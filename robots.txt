@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/romslab-sports-racing-games-tasy/sitemap.xml
